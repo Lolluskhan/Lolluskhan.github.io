@@ -119,6 +119,10 @@ footer::after { content:''; display:block; width:30px; height:1px; background:va
 .back-link:hover { color:var(--accent); }
 .back-link::before { content:"← "; }
 
+@media (min-width:641px) and (max-width:1000px) {
+  nav { flex-wrap:wrap; }
+  nav a { font-size:0.68rem; letter-spacing:0.08em; white-space:nowrap; padding:0.3rem 0.6rem; }
+}
 @media (max-width:640px) {
   .site-title { font-size:2rem; }
   main { padding:2rem 1.2rem; }
@@ -355,7 +359,7 @@ footer::after { content:''; display:block; width:30px; height:1px; background:va
     <a href="https://lolluskhan.github.io/index.html">Home</a>
     <a href="https://lolluskhan.github.io/frammenti/index.html">Frammenti</a>
     <a href="https://lolluskhan.github.io/viaggi/index.html" class="active">Viaggi</a>
-    <a href="https://lolluskhan.github.io/racconti/index.html">Racconti</a>
+    <a href="https://lolluskhan.github.io/componimenti/index.html">Componimenti e tenzoni</a>
     <a href="https://lolluskhan.github.io/fisica/index.html">Fisica e altro</a>
     <a href="https://lolluskhan.github.io/giochi/index.html">Giochi</a>
   </nav>

@@ -487,6 +487,21 @@ footer::after {
 .back-link::before { content: '← '; }
 
 /* RESPONSIVE */
+
+/* tablet e finestre strette: menu più compatto, ogni voce resta su una riga */
+@media (min-width: 641px) and (max-width: 1000px) {
+  nav { flex-wrap: wrap; }
+  nav a, .hero-nav a {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+  nav a { padding: 0.3rem 0.6rem; }
+  .hero-nav a { padding: 0.75rem 0.6rem; }
+  .section-card { padding: 1.5rem 0.8rem; }
+  .section-card-title { font-size: 0.95rem; }
+}
+
 @media (max-width: 640px) {
   .site-title { font-size: 2rem; }
   .sections-grid { grid-template-columns: 1fr; }
