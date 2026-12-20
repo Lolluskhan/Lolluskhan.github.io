@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Lorenzo Pulci">
+  <meta name="description" content="Gran Tenzone Poetica di Fisica — componimenti in rima di Lolluskhan e TomTomVir su In Missione.">
+  <title>Gran Tenzone Poetica di Fisica — In Missione</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    /* Impaginazione delle poesie: valida solo per questa pagina.
+       Font e colori sono ereditati da style.css, così tutto resta uniforme. */
+
+    /* Introduzione in prosa */
+    .intro {
+      max-width: 36em;
+      margin: 0 auto;
+      line-height: 1.75;
+      font-style: italic;
+    }
+
+    /* Separatore fra introduzione e poesie */
+    .separatore {
+      text-align: center;
+      margin: 2.5em 0;
+      letter-spacing: 0.8em;
+      opacity: 0.5;
+    }
+
+    /* Intestazione di ogni autore */
+    .autore-nome {
+      font-family: inherit;
+      font-size: 0.9em;
+      font-weight: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      text-align: center;
+      margin: 3em 0 2em;
+      display: flex;
+      align-items: center;
+      gap: 1em;
+    }
+    .autore-nome::before,
+    .autore-nome::after {           /* linee sottili ai lati del nome */
+      content: "";
+      flex: 1;
+      border-top: 1px solid currentColor;
+      opacity: 0.3;
+    }
+
+    /* Blocco della poesia: centrato nella pagina, versi allineati a sinistra */
+    .poesia {
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto 3em;
+    }
+    .poesia-titolo {
+      font-family: inherit;
+      font-size: 1.25em;
+      font-weight: normal;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5em;
+    }
+    .poesia-num {                   /* numero romano sopra il titolo */
+      display: block;
+      font-style: normal;
+      font-size: 0.75em;
+      letter-spacing: 0.15em;
+      opacity: 0.6;
+      margin-bottom: 0.3em;
+    }
+    .strofa {
+      margin: 0 0 1.8em;
+      line-height: 1.75;
+    }
+    .verso {
+      display: block;               /* ogni verso va a capo */
+      text-align: center;           /* ogni verso è centrato */
+    }
+    .firma {
+      text-align: center;
+      font-style: italic;
+      margin: -0.8em 0 0;
+      opacity: 0.8;
+    }
+
+    /* annulla gli stili che .intro ha nella home */
+    .article-body .intro { text-align: left; padding: 0; border-bottom: none; }
+
+    /* niente capolettera nelle poesie: con i versi centrati spezza le righe */
+    .article-body .poesia p:first-of-type::first-letter {
+      font: inherit;
+      float: none;
+      margin: 0;
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="site-title">In <span>Missione</span></div>
+    <!-- <p class="site-desc">La tua descrizione qui</p> -->
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../frammenti/index.html">Frammenti</a>
+      <a href="../viaggi/index.html">Viaggi</a>
+      <a href="index.html" class="active">Tensoni e co</a>
+      <a href="../fisica/index.html">Fisica e altro</a>
+      <a href="../giochi/index.html">Giochi</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <a href="index.html" class="back-link">Tensoni e co</a>
+
+    <div class="article-header">
+      <span class="article-cat">Tensoni e co</span>
+      <h1 class="article-title">Gran Tenzone Poetica di Fisica</h1>
+      <p class="article-date">20 dicembre 2026</p>
+    </div>
+
+    <div class="article-body">
+
+      <!-- ===== INTRODUZIONE ===== -->
+      <p class="intro">Sono qui raccolti dei componimenti scritti per gioco e per gloria, una tenzone poetica vecchio stile fra Lolluskhan e TomTomVir, dove la satira è legittimata da una condivisa passione per i giochi in rima e da una genuina amicizia. Non saranno comunque risparmiati affondi taglienti.</p>
+
+      <div class="separatore" aria-hidden="true">✦✦✦</div>
+
+      <!-- ===== LOLLUSKHAN ===== -->
+      <section>
+        <h2 class="autore-nome">Lolluskhan</h2>
+
+        <article class="poesia" id="poesia-1">
+          <h3 class="poesia-titolo"><span class="poesia-num">I</span>Virgilii Tommaso quel mostro sacro</h3>
+          <p class="strofa">
+            <span class="verso">Dall’ampie pianure che fur Mantovane</span>
+            <span class="verso">Discende l’Eroe, un chierico, un cane.</span>
+            <span class="verso">Per vie della storia, che gioia, che strazio!</span>
+            <span class="verso">Quel lanzichenecco lo trovi nel Lazio.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Di Latini e Greci le lingue son sue,</span>
+            <span class="verso">Per puntualizzare: le “i” sono due!</span>
+            <span class="verso">Segno dei Pesci, per gli altri un ariete,</span>
+            <span class="verso">Chiuderà Fisica per poi farsi prete.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Tornando indietro, giacché fu Lombardo,</span>
+            <span class="verso">Molti si aspettano doti di bardo.</span>
+            <span class="verso">Egli in effetti col flauto in cucina,</span>
+            <span class="verso">Canta in Sumero alle sei di mattina.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Poi al tramonto lo cogli a parare,</span>
+            <span class="verso">Per l’endecasillabo eretico altare:</span>
+            <span class="verso">“Cantami o diva, le mille favelle,</span>
+            <span class="verso">Di zotiche genti e vili ranelle”.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">O Sommo Poeta, gran mascalzone,</span>
+            <span class="verso">Che non distingue tensor da tenzone.</span>
+            <span class="verso">Se non volete la mente violata,</span>
+            <span class="verso">State lontani da Rocca di Papa!</span>
+          </p>
+          <p class="firma">Del Gentil Dott. Pulci</p>
+        </article>
+      </section>
+
+      <!-- ===== TOMTOMVIR ===== -->
+      <section>
+        <h2 class="autore-nome">TomTomVir</h2>
+
+        <article class="poesia" id="poesia-2">
+          <h3 class="poesia-titolo"><span class="poesia-num">II</span>Litania di Lollo pulcino</h3>
+          <p class="strofa">
+            <span class="verso">Da olenti paludi d’antica genia</span>
+            <span class="verso">Discende fetente un’anima impia</span>
+            <span class="verso">Sudante grondante per un biliardino,</span>
+            <span class="verso">A scriver poesie, mio Lollo pulcino.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Non è cosa tua, non stanno i tuoi versi:</span>
+            <span class="verso">Convienti cercare degli hobby diversi.</span>
+            <span class="verso">Ma tutto che provi non ti va bene,</span>
+            <span class="verso">Le gioie diventano subito pene.</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Coll’arco e le frecce per bosco intricato,</span>
+            <span class="verso">Fuggendo le fauci d’un cane arrabbiato,</span>
+            <span class="verso">Decidi che preferisci suonare:</span>
+            <span class="verso">Inizi a suonare, e che te ne pare?</span>
+            <span class="verso">Ti pare di già una noia tremenda,</span>
+            <span class="verso">Molli il pianoforte. Che dice l’agenda?</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Domani si parte per lidi orientali</span>
+            <span class="verso">E, ignaro foriero di olezzi fatali,</span>
+            <span class="verso">Dipingi dal vivo la Santa Sofia</span>
+            <span class="verso">E sfidi il califfo all’ordalia:</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Giù con il lato, giù col fendente!</span>
+            <span class="verso">Però, per essere un poco prudente,</span>
+            <span class="verso">Alfine la sfida nel sonno la fai.</span>
+            <span class="verso">E come se non ti bastassero i guai,</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Vorresti partire per lande germane</span>
+            <span class="verso">Alla ricerca di due cortigiane</span>
+            <span class="verso">Che hai visto per sbaglio un giorno a Trieste.</span>
+            <span class="verso">Che le mie parole non ti siano meste:</span>
+          </p>
+          <p class="strofa">
+            <span class="verso">Ho scritto per sfida, per celia, per gioco,</span>
+            <span class="verso">Ed ho risparmiato di aggiungere in loco</span>
+            <span class="verso">Di quando picchiasti uno zingarino</span>
+            <span class="verso">Perché sei razzista, mio Lollo pulcino.</span>
+          </p>
+        </article>
+      </section>
+
+    </div>
+
+  </main>
+
+  <div class="newsletter-footer">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3G2FS-W3zI1GXiiSRekM2X8tKb7njVlQ4VgkjXPY2OQXmsw/viewform" target="_blank">Iscriviti alla newsletter</a>
+  </div>
+
+  <footer>
+    <!-- La tua firma qui -->
+  </footer>
+
+<script data-goatcounter="https://lolluskhan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
