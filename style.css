@@ -486,6 +486,67 @@ footer::after {
 .back-link:hover { color: var(--accent); }
 .back-link::before { content: '← '; }
 
+/* AUDIOLETTURA (lettore sotto il titolo, vedi audio-lettura.js) */
+.audio-lettura {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-top: 1.3rem;
+  text-align: left;
+}
+
+.audio-play {
+  flex-shrink: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.audio-play svg { width: 0.8rem; height: 0.8rem; fill: currentColor; }
+.audio-play:hover, .in-ascolto .audio-play { background: var(--accent); color: var(--bg-card); }
+.audio-play:focus-visible, .audio-barra:focus-visible { outline: 2px solid var(--accent-light); outline-offset: 2px; }
+.audio-play:disabled { opacity: 0.4; cursor: default; }
+
+.audio-testo { display: flex; flex-direction: column; line-height: 1.35; }
+
+.audio-etichetta {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+}
+
+.audio-meta {
+  font-size: 0.72rem;
+  font-style: italic;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.audio-barra {
+  width: 11rem;
+  height: 3px;
+  margin-top: 0.4rem;
+  background: var(--border);
+  cursor: pointer;
+  position: relative;
+}
+
+.audio-barra[hidden] { display: none; }
+
+/* area di tocco più ampia della linea sottile */
+.audio-barra::before { content: ''; position: absolute; inset: -8px 0; }
+
+.audio-barra-piena { height: 100%; width: 0; background: var(--accent); }
+
 /* RESPONSIVE */
 
 /* tablet e finestre strette: menu più compatto, ogni voce resta su una riga */
